@@ -1,19 +1,21 @@
-# Arduino sensor driver
+# Arduino 차량 연동
 
-BROON T870 Arduino의 차량별 펌웨어와 분리해, PC에서 실행하는 rosserial bringup만
-`ros/`에 둔다. Catkin 패키지 이름은 기존 명령과 호환되도록
-`vehicle_interface_bringup`을 유지한다.
+BROON T870의 PC 측 rosserial 실행과 하얀차 Arduino Uno 펌웨어를 함께 관리합니다.
 
-하얀차·검은차 Arduino 펌웨어는 이 디렉터리로 옮기거나 수정하지 않는다. 두 펌웨어 모두
-동일한 ROS 메시지와 직렬 연결을 사용하며, 한 ROS Master에서는 실제 연결한 차량의
-Arduino 하나만 실행한다.
+| 경로 | 역할 |
+|---|---|
+| [`ros/`](ros/) | PC 측 Catkin 패키지 `vehicle_interface_bringup`, launch·직렬 설정 |
+| [`firmware/BROON_T870_White_Car/`](firmware/BROON_T870_White_Car/README.md) | 하얀차 Uno 스케치·제어 코어·차량 설정·ROS 브리지 |
+
+펌웨어는 Arduino 도구로 별도 컴파일하며 `catkin_make`는 보드에 펌웨어를 업로드하지 않습니다.
+ROS 메시지는 `src/interfaces/vehicle_interface/erp42_msgs`에서 관리합니다.
 
 ## 포트 설정
 
 기본 연결값은 [`ros/config/serial.yaml`](ros/config/serial.yaml)에서 변경한다.
 
 ```yaml
-port: /dev/ttyACM0
+port: /dev/arduino
 baud: 57600
 ```
 

@@ -126,3 +126,10 @@ T자·평행주차는 기록된 RDDF를 사용하고, 설정된 거리에서 방
 설계 문서는 이전 개발 단계의 참고 자료이며, 전체 통합의 현재 기본 실행 구성은 이 문서와
 실제 launch를 기준으로 합니다. 테스트 코드·시험 전용 launch·자동 검증 산출물은
 업로드본에서 제외했으며 개발 워크스페이스에 보존되어 있습니다.
+
+## Arduino 하위 제어기
+
+하얀차 펌웨어는 [`BROON_T870_White_Car`](../src/sensor_drivers/arduino/firmware/BROON_T870_White_Car/README.md)에 있습니다.
+PC 측 Control이 `/erp42_serial/drive`를 발행하면 `RosBridge.h`가 Uno 명령으로
+변환하고, 하위 제어기가 구동 PWM·속도 PI·조향·엔코더를 처리합니다.
+피드백은 `/erp42_serial/feedback`으로 전달됩니다. 펌웨어 빌드는 Catkin 빌드와 분리됩니다.

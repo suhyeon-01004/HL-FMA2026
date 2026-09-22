@@ -60,3 +60,11 @@ __pycache__/
 !.env.example
 .venv/
 venv/
+
+# Arduino firmware build products and generated ROS headers
+/src/sensor_drivers/arduino/firmware/**/build/
+/src/sensor_drivers/arduino/firmware/**/libraries/
+/src/sensor_drivers/arduino/firmware/**/ros_lib/
+*.elf
+*.hex
+*.eep

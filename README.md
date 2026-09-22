@@ -42,6 +42,7 @@ flowchart LR
 | `run.sh` | 전체 실차 실행 진입점 |
 | [`src/stier_bringup`](src/stier_bringup/README.md) | 센서·위치 추정·인지·미션·제어 통합 launch |
 | [`src/sensor_drivers`](src/sensor_drivers/README.md) | LiDAR, USB Camera, u-blox GPS/NTRIP, Xsens IMU, Arduino |
+| [`src/sensor_drivers/arduino/firmware`](src/sensor_drivers/arduino/firmware/BROON_T870_White_Car/README.md) | 하얀차 Arduino Uno 펌웨어·배선·빌드 안내 |
 | [`src/interfaces`](src/interfaces/README.md) | 센서·인지·미션·경로·차량 통신 메시지 |
 | [`src/localization`](src/localization/README.md) | ROS 패키지명 `mando_localization`; 센서 융합, TF, RDDF 초기화·추적 |
 | [`src/object_detection`](src/object_detection/README.md) | RDDF ROI와 DBSCAN 장애물 군집 |
@@ -147,7 +148,7 @@ Arduino 포트·baud는 [`serial.yaml`](src/sensor_drivers/arduino/ros/config/se
 
 ## 포함·제외 기준
 
-- **포함:** 실행 소스, ROS 메시지, launch/config, 기본 RDDF, 추론 모델, 센서 드라이버와 원본 라이선스.
+- **포함:** 실행 소스, ROS 메시지, launch/config, 기본 RDDF, 추론 모델, 센서 드라이버, 하얀차 Arduino 펌웨어와 원본 라이선스.
 - **유지한 데이터:** `localization/test_data`의 대체 주행 코스는 `hongik_*` launch 옵션이 참조하는 RDDF·설정 데이터입니다.
 - **제외:** 단위·통합 테스트 코드, 합성 미션 재생 예제, 시험 전용 launch·CI, rosbag, 빌드·로그·캐시, 문서 화면 검증 이미지와 자동 검증 보고서.
 - 테스트 등록과 테스트 전용 의존성도 제거하여 일반 `catkin_make`로 빌드할 수 있게 구성했습니다.
