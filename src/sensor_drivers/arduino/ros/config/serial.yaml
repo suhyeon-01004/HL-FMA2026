@@ -1,0 +1,4 @@
+# Arduino Uno rosserial connection. ttyACM*, ttyUSB*, and /dev/serial/by-id/*
+# paths are all accepted. Prefer /dev/serial/by-id/* when a stable path exists.
+port: /dev/arduino
+baud: 57600
