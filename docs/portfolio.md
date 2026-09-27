@@ -73,7 +73,7 @@ S자 구간에서는 직사각형 전방 ROI만으로 굽은 경로의 관심 �
 
 코드 근거: [nearest_obstacle_side / offset_path](https://github.com/suhyeon-01004/HL-FMA2026/blob/05a8f6720515e4e0087934545e36a4941e84972d/src/path_planner/scripts/rddf_offset_planner_node.py) · [오프셋 설정](https://github.com/suhyeon-01004/HL-FMA2026/blob/05a8f6720515e4e0087934545e36a4941e84972d/src/path_planner/config/rddf_offset.yaml).
 
-논문에서의 이수현 역할은 공동저자이며, 현장 발표자는 이찬영으로 기록되어 있습니다. 논문 전체 알고리즘의 단독 개발 또는 직접 발표 실적으로 확장하지 않습니다.
+논문에서의 이수현 역할은 공동저자이며, 현장 발표자는 조현제로 기록되어 있습니다. 논문 전체 알고리즘의 단독 개발 또는 직접 발표 실적으로 확장하지 않습니다.
 
 ## 5. 주차 후보 선택과 동적 장애물 정지
 
